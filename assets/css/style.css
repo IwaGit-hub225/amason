@@ -1,0 +1,467 @@
+@charset "UTF-8";
+/* トップページ */
+#wrapper{
+    width: 100%;
+    margin: 0 auto;
+}
+body{
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #ccc;
+    width: 100%;
+    
+}
+.logo{
+    margin:20px 0 0 20px;
+    padding-right: 0px;
+}
+.logo img{
+    width: 20%;
+}
+header{
+    display: flex;
+    background-color: rgba(5, 3, 23, 0.9);
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+}
+header ul,li{
+    display: flex;
+    padding-left: 20px;
+    color: white;
+}
+#header-nav ul li{
+    margin: 0 20px 0 10px;
+    white-space:  nowrap;
+}
+header li:hover{
+    color: red;
+}
+#nav-a{
+    text-decoration: none;
+    color: inherit;
+}
+        /* 検索領域 */
+form{
+    background-color: #010622d1;
+    text-align: center;
+}
+input[type="text"],
+input[type="submit"] {
+    font-size: 1em; /* テキスト大きくする */
+    padding: 0.1em; /* ボタンを大きくする */
+}
+        /* 画像領域 */
+#screenshot{
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+}
+        /* 商品一覧領域 */
+.shopbox{
+    padding: 50px;
+    background-color: rgb(189, 190, 190);
+}
+#shop-list{
+    background-color: rgba(85, 85, 85, 0.582);
+}
+.product-list {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    width: 100%;
+    border-radius: 10px; /* 領域の角を丸くする */
+}
+.product-list2{
+    background-color: rgba(85, 85, 85, 0.582);
+    flex-wrap: nowrap;
+    width: 100%;
+    display: flex;
+    margin-top: 50px;
+    border-radius: 10px; 
+    overflow-x: auto;
+}
+.product-list3{
+    background-color: rgba(85, 85, 85, 0.582);
+    flex-wrap: nowrap;
+    width: 100%;
+    display: flex;
+    margin-top: 50px;
+    border-radius: 10px; 
+    overflow-x: auto;
+}
+.product-list4{
+    background-color: rgba(85, 85, 85, 0.582);
+    flex-wrap: nowrap;
+    width: 100%;
+    display: flex;
+    margin-top: 50px;
+    border-radius: 10px; 
+    overflow-x: auto;
+}
+.product-list5{
+    background-color: rgba(85, 85, 85, 0.582);
+    flex-wrap: nowrap;
+    width: 100%;
+    display: flex;
+    margin-top: 50px;
+    border-radius: 10px; 
+    overflow-x: auto;
+}
+.product-list6{
+    background-color: rgba(85, 85, 85, 0.582);
+    flex-wrap: nowrap;
+    width: 100%;
+    display: flex;
+    margin-top: 50px;
+    border-radius: 10px; 
+    overflow-x: auto;
+}
+.product {
+    flex: 0 0 200px; /* 3つ横並びにするための幅指定 */
+    margin: 10px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    text-align: center;
+    max-width: 15%;
+    max-height: 8%;
+
+    box-sizing: border-box;/* サイズ強制に使用 */
+    border-radius: 10px;
+}
+
+.product img{
+    border: purple;
+    height: auto;
+    width: 100%;
+    max-width: 100%;
+    max-height: 50%;
+    border-radius: 10px;
+}
+#name-product,a{
+    color: rgb(138, 165, 198);
+    font-size: 100%;
+    overflow-wrap: break-word;
+    text-decoration: none;
+    margin: 0;
+}
+#name-product a:hover{
+    color: rgb(255, 93, 48);
+}
+#summary-product{
+    color: rgb(233, 10, 10);
+    margin: 0;
+}
+#price-product{
+    color: coral;
+    margin: 0;
+}
+#summary-product{
+    color: rgb(1, 1, 1);
+}
+
+
+/* トップへ戻る */
+.top{
+    background-color: rgb(68, 68, 101);
+    transition: background-color 0.3s;
+    text-align: center;
+    padding: 10px;
+}
+#top{
+    /* 無駄な領域を削除している */
+    margin: 0;
+    color: rgb(7, 7, 7);
+}
+.top:hover{
+    background-color: rgba(126, 127, 188, 0.709);
+}
+        /* フッター領域 */
+footer{
+    margin-top: auto;
+    background-color: rgba(5, 3, 23, 0.967);
+    text-align: center;
+    color: white;
+    bottom: 0;
+}
+/* ショップ */
+@media only screen and (max-width:768px){
+    body{
+        width: 250%;
+    }
+    html{
+        width: 100%;
+        font-size: 18px;
+    }
+}
+.div-breadcrumb{
+    background-color: white;
+}
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  margin-bottom: 0;
+}
+.breadcrumb li{
+    padding-left: 5px;
+    color: #000;
+}
+.breadcrumb li:not(:last-of-type)::after {
+  content: "›";
+  color: #777; 
+  padding-left: 5px;
+}
+
+.shop-product {
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+}
+.section {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 10px 0 10px;
+    width: 180%;
+    min-width: 600px;
+    max-width: 1000px;
+    position: relative;
+}
+.shop-section{
+    width: 100%;
+}
+
+.preview{
+    border: 1px solid #000;
+    overflow: hidden;
+    position: absolute;
+    top: 0;
+    left: 550px;
+    height: 400px;
+    width: 400px;
+    visibility: hidden;
+}
+.preview.active{
+    visibility: visible;
+}
+.preview_img{
+    display: block;
+    width: 1300px;
+    margin-top: -100px; 
+    margin-left: -250px; 
+    z-index: 1;
+}
+.left{
+    width: 50%;
+    position: relative;
+    margin:30px 30px 10px 30px;
+}
+.zoom_img{
+    display: block;
+    width: 100%;
+}
+.img_wrap{
+    position: relative;
+}
+
+.lens{
+    background-color: rgba(0, 0, 0, 0.3);
+    position: absolute;
+    top: 25px; /* あとでJSで値を設定する */
+    left: 25px; /* あとでJSで値を設定する */
+    height: 150px;
+    width: 150px;
+ 
+    visibility: hidden;
+}
+.left:hover .lens{
+    visibility: visible;
+}
+
+#div-img img{
+    width: 50%;
+}
+#div-name-product,
+#div-summary-product,
+#div-price-product {
+    flex: 1;
+}
+#div-name-product{
+    border-bottom: 1px solid gray;
+}
+#div-summary-product{
+    border-bottom: 1px solid gray;
+}
+#div-price-product{
+    border-bottom: 1px solid gray;
+}
+#div-url-product{
+    border-bottom: 1px solid gray;
+}
+#div-url-product a:hover{
+    color: red;
+}
+.explanation{
+    flex-direction: column;
+}
+.cart{
+    width: 100%;
+    padding-top: 50px;
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
+
+    display: flex;
+    flex-direction: column;
+}
+.option{
+    border-radius: 10px;
+    width: 100%;
+}
+.add-to-cart{
+    margin-top: 10px;
+    width: 100%;
+    border-radius: 10px;
+    background-color: yellow;
+    border-width: 0;
+    text-align: center;
+}
+.add-pay{
+    margin-top: 10px;
+    width: 100%;
+    border-radius: 10px;
+    background-color: orange;
+    border-width: 0;
+}
+.image2-5{
+    display: flex;
+    margin-left: 30px;
+}
+.image2-5 img{
+    width: 80px;
+    height: 80px;
+}
+/* カート */
+.content{
+    background-color: white;
+    width: 80%;
+    padding: 1px;
+}
+.row{
+    display: flex;
+    border: 1px solid gray;
+    margin: 20px 50px 20px 50px;
+    border-radius: 10px;
+}
+.row h3{
+    font-size: 100%;
+}
+.row img{
+    border-radius: 10px;
+}
+
+/* ショップ２ */
+video{
+    width: 600px;
+    height: auto;
+    margin:30px 30px 80px 30px;
+}
+.cart2{
+    width: 200px;
+    padding-top: 50px;
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
+
+    display: flex;
+    flex-direction: column;
+}
+.shop2-section{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+/* お会計 */
+.pay-form{
+    background-color: white;
+}
+.pay-form h3{
+    border-bottom: 5px solid gray;
+}
+.form-group{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+label{
+    text-align: center;
+}
+.form-title{
+    color: rgb(252, 55, 55);
+}
+.form-title1{
+    text-decoration: underline;
+}
+.btn-blue{
+    background-color: yellow;
+    border-width: 0;
+    border-radius: 10px;
+    padding: 10px;
+}
+.btn-gray{
+    background-color: gray;
+    border-width: 0;
+    border-radius: 10px;
+    padding: 10px;
+}
+/* pay_end */
+#top-turn{
+    color: #000000;
+    display: flex;
+}
+.top-turn{
+    background-color: rgb(142, 142, 201);
+    border-radius: 10px;
+    border-width: 0;
+    padding: 5px 20px 5px 20px;
+}
+.top-turn1{
+    justify-content: center;
+    display: flex;
+}
+#end-message{
+    justify-content: center;
+    display: flex;
+    margin-left: 20px;
+    margin-top: 200px;
+    font-size: 300%;
+}
+/* インフォメーション */
+
+
+/* モバイル対応 */
+/* vue.jsのcss部分 */
+.fade-enter-active, .fade-leave-active {
+    transition: opacity 1s;
+}
+.fade-enter, .fade-leave-to {
+    opacity: 0;
+}
+
+.slide-fade-enter-active {
+    transition: all .3s ease;
+}
+.slide-fade-leave-active {
+    transition: all .8s cubic-bezier(1.0, 0.5, 0.8, 1.0);
+}
+.slide-fade-enter, .slide-fade-leave-to {
+    transform: translateY(-30px);
+    opacity: 0;
+}
