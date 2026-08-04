@@ -58,16 +58,23 @@
   </div>
 </template>
 
-<script setup>
-const onClick = () => {
-  alert('この機能は未実装です');
+<script setup lang="ts">
+interface Product {
+  id: number
+  name: string
+  category_id: number
+  category_name: string
+  price: number
+  image: string
+  summary: string
 }
 
-// 仮の商品データ（本番はAPIやサーバーから取得）
-const products = ref([
-  // { id: 1, name: '商品名', summary: '説明', price: 1000, image: 'sample.jpg', category_id: 100 }
-  // ...商品データをここに追加...
-])
+const onClick = () => {
+  alert('この機能は未実装です')
+}
+
+const { data: productsData, error } = await useFetch<Product[]>('/api/products')
+const products = computed(() => productsData.value ?? [])
 
 const categories = [
   { id: 100, name: '家具', class: 'product-list' },
@@ -87,8 +94,12 @@ const currentImageIndex = ref(0)
 const searchQuery = ref('')
 const cartCount = ref(0) // カート数はストアやlocalStorageで管理推奨
 
-const filteredProducts = (categoryId) => {
+const filteredProducts = (categoryId: number) => {
   return products.value.filter(p => p.category_id === categoryId)
+}
+
+const productLink = (product: Product) => {
+  return `/product/${product.id}`
 }
 
 const onSearch = () => {
