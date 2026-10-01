@@ -99,7 +99,7 @@ const filteredProducts = (categoryId: number) => {
 }
 
 const productLink = (product: Product) => {
-  return `/product/${product.id}`
+  return `/shop?id=${product.id}`
 }
 
 const onSearch = () => {
